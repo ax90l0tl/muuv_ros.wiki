@@ -5,7 +5,7 @@
 ## [Muuv ros](https://github.com/ax90l0tl/muuv_ros/wiki/Muuv-ros)
 - [drivers](https://github.com/ax90l0tl/muuv_ros/wiki/drivers)
     - [Adding new drivers](https://github.com/ax90l0tl/muuv_ros/wiki/drivers#adding-new-drivers)
-    - [Using Drivers in Other Packages](https://github.com/ax90l0tl/muuv_ros/wiki/drivers#using-drivers-in-other-packag)
+    - [Using Drivers in Other Packages](https://github.com/ax90l0tl/muuv_ros/wiki/drivers#using-drivers-in-other-packages)
 - [muuv_control](https://github.com/ax90l0tl/muuv_ros/wiki/muuv_control)
 - [muuv_msgs](https://github.com/ax90l0tl/muuv_ros/wiki/muuv_msgs)
 - [muuv_ros](https://github.com/ax90l0tl/muuv_ros/wiki/muuv_ros)

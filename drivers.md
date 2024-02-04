@@ -1,8 +1,8 @@
 # Overview #
 This package contains submodules to the drivers [here](https://git.whoi.edu/mural/drivers). Each driver will have its own wiki page and README.md with information on the API and how to use.
 
-- [Adding New Drivers](https://git.whoi.edu/mural/muuv_tests/ros2_ws/-/wikis/Home/Muuv_ros/drivers#adding-new-drivers)
-- [Using Drivers in Other Packages](https://git.whoi.edu/mural/muuv_tests/ros2_ws/-/wikis/Home/Muuv_ros/drivers#using-drivers-in-other-packages)
+  - [Adding new drivers](https://github.com/ax90l0tl/muuv_ros/wiki/drivers#adding-new-drivers)
+  - [Using Drivers in Other Packages](https://github.com/ax90l0tl/muuv_ros/wiki/drivers#using-drivers-in-other-packages)
 
 # Guide #
 
