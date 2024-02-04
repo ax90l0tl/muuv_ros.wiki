@@ -6,8 +6,8 @@ Some conventions/common things amongst packages:
 
 
 # Packages #
-- [Muuv_ros](https://git.whoi.edu/mural/muuv_tests/ros2_ws/-/wikis/Home/Muuv_ros)
-- [Muuv_sim](https://git.whoi.edu/mural/muuv_tests/ros2_ws/-/wikis/Home/Muuv_sim)
-- [pid](https://git.whoi.edu/mural/muuv_tests/ros2_ws/-/wikis/Home/pid)
-- [Plankton](https://git.whoi.edu/mural/muuv_tests/ros2_ws/-/wikis/Home/Plankton)
-- [custom_msg_srv](https://git.whoi.edu/mural/muuv_tests/ros2_ws/-/wikis/Home/custom_msg_srv)
+- [Muuv_ros](https://github.com/ax90l0tl/muuv_ros/wiki/Muuv_ros)
+- [Muuv_sim](https://github.com/ax90l0tl/muuv_ros/wiki/Muuv_sim)
+- [pid](https://github.com/ax90l0tl/muuv_ros/wiki/pid)
+- [Plankton](https://github.com/ax90l0tl/muuv_ros/wiki/Plankton)
+- [custom_msg_srv](https://github.com/ax90l0tl/muuv_ros/wiki/custom_msg_srv)
