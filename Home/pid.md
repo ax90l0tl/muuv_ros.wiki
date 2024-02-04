@@ -1,9 +1,9 @@
 # Overview #
 Includes a C++ pid implementation based on the ROS1 [**library**](http://wiki.ros.org/pid) and a pid component node. More info about ROS2 components [**here**](https://docs.ros.org/en/foxy/Concepts/About-Composition.html) and [**here**](https://roscon.ros.org/2019/talks/roscon2019_composablenodes.pdf).
 
-- [Launch Files](https://git.whoi.edu/mural/muuv_tests/ros2_ws/-/wikis/Home/pid#launch-files)
-- [Nodes](https://git.whoi.edu/mural/muuv_tests/ros2_ws/-/wikis/Home/pid#nodes)
-- [Import](https://git.whoi.edu/mural/muuv_tests/ros2_ws/-/wikis/Home/pid#import)
+- [Launch Files](https://github.com/ax90l0tl/muuv_ros/wiki/pid#launch-files)
+- [Nodes](https://github.com/ax90l0tl/muuv_ros/wiki/pid#launch-files)
+- [Import](https://github.com/ax90l0tl/muuv_ros/wiki/pid#import)
 
 # Launch Files #
 1. `muuv.pid.launch.py`
